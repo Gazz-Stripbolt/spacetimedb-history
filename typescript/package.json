@@ -1,6 +1,6 @@
 {
   "name": "@pogly/spacetimedb-history",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Audit log, per-person undo/redo and point-in-time reads for SpacetimeDB, as a submodule. A stopgap until native time travel. Same schema as history.rs / History.cs.",
   "license": "MIT",
   "type": "module",
@@ -45,10 +45,10 @@
     "category": "database"
   },
   "peerDependencies": {
-    "spacetimedb": ">=2.13.0 <2.18.0"
+    "spacetimedb": ">=2.13.0 <2.19.0"
   },
   "devDependencies": {
-    "spacetimedb": "2.17.*",
+    "spacetimedb": "2.18.*",
     "typescript": "^5.9.0"
   },
   "publishConfig": {
